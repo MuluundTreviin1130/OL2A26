@@ -1,0 +1,100 @@
+{
+  "targets": [
+    "E_import_grid_kWh",
+    "E_export_grid_kWh",
+    "E_import_ec_pv_kWh",
+    "E_import_ec_ev_kWh",
+    "E_total_load_kWh",
+    "PV_generation_kWh",
+    "npc_eur",
+    "grid_interaction_kwh"
+  ],
+  "feature_names": [
+    "pv_kwp",
+    "bess_kwh",
+    "system_id",
+    "profile_id",
+    "N_EV_total",
+    "N_EV_bidirectional"
+  ],
+  "feature_encoding": {
+    "system_id": "hash32",
+    "profile_id": "hash32"
+  },
+  "profile_id": "406c8381a55db5b224950b4eb1aac9aaed943e1f",
+  "system_id": "PV_BESS_HP_V2H",
+  "signature_hash": "de16aa629a86a5e86f1a21b5c7608de5a62a302ec80150bb6b115a61b07222aa",
+  "signature_dict": {
+    "input_schema": {
+      "names": [
+        "pv_kwp",
+        "bess_kwh"
+      ],
+      "count": 2,
+      "dtypes": []
+    },
+    "target_schema": {
+      "names": [
+        "E_import_grid_kWh",
+        "E_export_grid_kWh",
+        "E_import_ec_pv_kWh",
+        "E_import_ec_ev_kWh",
+        "E_total_load_kWh",
+        "PV_generation_kWh",
+        "npc_eur",
+        "grid_interaction_kwh"
+      ],
+      "count": 8,
+      "train_targets": [
+        "E_import_grid_kWh",
+        "E_export_grid_kWh",
+        "E_import_ec_pv_kWh",
+        "E_import_ec_ev_kWh",
+        "E_total_load_kWh",
+        "PV_generation_kWh"
+      ],
+      "runtime_targets": [
+        "E_import_grid_kWh",
+        "E_export_grid_kWh",
+        "E_import_ec_pv_kWh",
+        "E_import_ec_ev_kWh",
+        "E_total_load_kWh",
+        "PV_generation_kWh",
+        "npc_eur",
+        "grid_interaction_kwh"
+      ]
+    },
+    "feature_schema": {
+      "names": [
+        "pv_kwp",
+        "bess_kwh",
+        "system_id",
+        "profile_id",
+        "N_EV_total",
+        "N_EV_bidirectional"
+      ],
+      "encoding": {
+        "system_id": "hash32",
+        "profile_id": "hash32"
+      }
+    },
+    "profile_id": "406c8381a55db5b224950b4eb1aac9aaed943e1f",
+    "system_id": "PV_BESS_HP_V2H",
+    "system_flags": {
+      "system_id": "PV_BESS_HP_V2H",
+      "flags": {}
+    },
+    "timeseries_id": "Vienna",
+    "engine_version": "unknown",
+    "objectives": {
+      "names": [
+        "npc_eur",
+        "grid_interaction_kwh"
+      ],
+      "minimize": [
+        true,
+        true
+      ]
+    }
+  }
+}
